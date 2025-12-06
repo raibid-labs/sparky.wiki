@@ -4,6 +4,7 @@ Welcome to the sparky wiki!
 
 ## Documentation
 
+- [RELEASE](RELEASE.md)
 - [STRUCTURE](STRUCTURE.md)
 - [blog-publishing](guides/blog-publishing.md)
 - [parallel-issues](guides/parallel-issues.md)

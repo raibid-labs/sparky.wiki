@@ -2,6 +2,7 @@
 
 ## Documentation
 
+- [Release](RELEASE.md)
 - [Structure](STRUCTURE.md)
 - [Blog Publishing](guides/blog-publishing.md)
 - [Parallel Issues](guides/parallel-issues.md)
