@@ -6,6 +6,7 @@ Welcome to the sparky wiki!
 
 - [RELEASE](RELEASE.md)
 - [STRUCTURE](STRUCTURE.md)
+- [TESTING](TESTING.md)
 - [blog-publishing](guides/blog-publishing.md)
 - [parallel-issues](guides/parallel-issues.md)
 - [parallel-workstreams](guides/parallel-workstreams.md)

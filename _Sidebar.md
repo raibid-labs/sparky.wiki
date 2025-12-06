@@ -4,6 +4,7 @@
 
 - [Release](RELEASE.md)
 - [Structure](STRUCTURE.md)
+- [Testing](TESTING.md)
 - [Blog Publishing](guides/blog-publishing.md)
 - [Parallel Issues](guides/parallel-issues.md)
 - [Parallel Workstreams](guides/parallel-workstreams.md)
